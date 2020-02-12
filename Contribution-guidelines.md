@@ -20,6 +20,6 @@ It is recommended that users who wish to contribute to the codebase should adher
 3. name the branch succintly and accurately such that it describes the code objective, e.g. `feature/sputtering` 
 4. ensure regular commits with clear commit messages (a great guide can be found [here](https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/)) to the working branch
 5. ensure that all pre-rolled tests complete without error, and investigate building your own test suite to ensure full compatability
-6. submit a Pull Request from your working branch to the master branch and ensure code review by a UCLCHEM developer is selected 
+6. when your contribution is complete, submit a Pull Request from your working branch to the master branch of UCLCHEM and ensure code review by a UCLCHEM developer is selected 
 7. Selected developer will review your code and either suggest changes/improvements or merge the changes to the master branch
 8. Enjoy your contribution to an open source code being part of a public release :) 
