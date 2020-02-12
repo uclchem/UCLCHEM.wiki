@@ -1,13 +1,14 @@
-**Preamble**
+## **Preamble**
+
 This file will gradually grow alongside the code, outlining best practises and guidelines that are recommended for contributions. 
 
 We **actively encourage contributions** and are happy to discuss potential applications with you - simply get in touch! 
 
-**Contribution motivations**
+## **Contribution motivations**
 
 UCLCHEM encourages Continuous Integration (CI) practice from its contributors. Developers - as well as users who wish to contribute to the ongoing development - of UCLCHEM should follow the guidelines below for ensuring their code is easily and painlessly integrated in to the public release (i.e. the master branch).
 
-**CI workflow applied to UCLCHEM**
+## **CI workflow applied to UCLCHEM**
 
 It is recommended that users who wish to contribute to the codebase should adhere to the following workflow: 
 
